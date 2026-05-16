@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(185deg, #0f172a, #1e293b);
+}
+.tasks {
+  text-align: center;
+}
+.tasks h1 {
+  color: #e2e8f0;
+  font-size: 49px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  letter-spacing: 1px;
+}
+.cards {
+  display: flex;
+  gap: 25px;
+}
+.card {
+  width: 250px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: 500;
+  color: #f8fafc;
+  background: linear-gradient(145deg, #334155, #1e293b);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.275);
+  position: relative;
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.05) rotateX(8deg) rotateY(-8deg);
+  box-shadow: 20px 45px rgba(0, 0, 0, 0.4) 0 0 25px rgba(148, 163, 184, 0.15);
+}
+.card::before {
+  content: "";
+  position: absolute;
+  top: -115%;
+  left: -165%;
+  width: 120%;
+  height: 300%;
+  background: rgba(255, 255, 255, 0.12);
+  transform: rotate(20deg);
+  filter: blur(4px);
+  transition: 0.7s ease;
+}
